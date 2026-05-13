@@ -1,1 +1,0 @@
-Automatically mint on-chain "Proof of Contribution" ERC-1155 badges to top Drips Wave contributors. Tracks closed GitHub Issues, tallies points per Ethereum address, and mints badges to every qualifying wallet via GitHub Actions — no manual effort required.
