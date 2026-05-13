@@ -1,0 +1,27 @@
+name: Wave Badge Bot
+
+on:
+  schedule:
+    - cron: "0 0 1 * *"   # First day of every month
+  issues:
+    types: [closed]        # Also fires on every issue close
+
+jobs:
+  mint-badges:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: npm
+
+      - run: npm ci
+
+      - name: Run minting bot
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          MINTER_PRIVATE_KEY: ${{ secrets.MINTER_PRIVATE_KEY }}
+          WAVE_ID: ${{ vars.WAVE_ID }}
+        run: node mintBot.js

@@ -1,0 +1,6 @@
+{
+  "threshold": 50,
+  "contractAddress": "0x0000000000000000000000000000000000000000",
+  "network": "polygon",
+  "rpcUrl": "https://polygon-rpc.com"
+}

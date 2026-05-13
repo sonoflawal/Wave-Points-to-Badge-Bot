@@ -1,0 +1,13 @@
+{
+  "name": "wave-badge-bot",
+  "version": "1.0.0",
+  "description": "Mint on-chain Proof of Contribution badges for top Wave contributors",
+  "main": "mintBot.js",
+  "scripts": {
+    "mint": "node mintBot.js"
+  },
+  "dependencies": {
+    "ethers": "6.13.4",
+    "@octokit/rest": "21.0.2"
+  }
+}
